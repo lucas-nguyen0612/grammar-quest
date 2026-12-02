@@ -27,8 +27,8 @@ where / when / why bằng gì?	where = in/at which · when = on/at/in which · w
 the house I used to live … ?	Bỏ where thì thêm giới từ: the house I used to live in	mlh-chuong-3-menh-de::02-menh-de-quan-he
 Hai chỗ đặt giới từ trong mệnh đề quan hệ?	Trước whom/which (trang trọng): with whom he worked · Sau động từ (thân mật): who he worked with	mlh-chuong-3-menh-de::02-menh-de-quan-he
 about who / for that được không?	Không. Giới từ chỉ đứng trước whom và which.	mlh-chuong-3-menh-de::02-menh-de-quan-he
-without đặt ở đâu?	Trước whom/which: the woman without whom I can't live. Không để cuối.	mlh-chuong-3-menh-de::02-menh-de-quan-he
-look after, listen to trong mệnh đề quan hệ?	Không tách: the child (who) I look after	mlh-chuong-3-menh-de::02-menh-de-quan-he
+without đặt ở đâu?	Văn trang trọng (theo sách): trước whom/which: the woman without whom I can't live. Lời nói hằng ngày vẫn gặp *the woman I can't live without*.	mlh-chuong-3-menh-de::02-menh-de-quan-he
+look after, look up trong mệnh đề quan hệ?	Không tách: the child (who) I look after · the word (that) I looked up	mlh-chuong-3-menh-de::02-menh-de-quan-he
 many of + ? (người) · none of + ? (vật)	many of whom · none of which (có dấu phẩy phía trước)	mlh-chuong-3-menh-de::02-menh-de-quan-he
 Mệnh đề xác định là gì?	Cho biết người/vật nào, không có dấu phẩy: the man who called you	mlh-chuong-3-menh-de::02-menh-de-quan-he
 Mệnh đề không xác định là gì?	Thêm thông tin về người/vật đã rõ, có dấu phẩy: Hanoi, which is the capital, …	mlh-chuong-3-menh-de::02-menh-de-quan-he
@@ -47,7 +47,7 @@ Mệnh đề trạng ngữ đứng trước mệnh đề chính thì cần gì?	
 where và wherever khác nhau thế nào?	where = ở nơi đó: Stay where you are. wherever = bất cứ nơi đâu: I'll go wherever you go.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 Nói về tương lai: mệnh đề when / until / as soon as chia thì gì?	Thì hiện tại: I'll write to her when I have time. (không dùng will)	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 Sự thật, thói quen: mệnh đề thời gian chia thì gì?	Hiện tại ở cả hai: When you heat ice, it turns to water.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
-since: mệnh đề chính và mệnh đề since chia thì gì?	Chính: hiện tại hoàn thành; since: quá khứ đơn. I haven't played rugby since I left university.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
+since: mệnh đề chính và mệnh đề since chia thì gì?	Chính: hiện tại hoàn thành; since: thường là quá khứ đơn (mốc đã qua). I haven't played rugby since I left university.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 Rút gọn mệnh đề thời gian: sau before / after / since dùng gì?	V-ing: Think carefully before deciding.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 while dùng khi nào?	Hai việc song song: John cooked supper while I watched TV.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 as dùng khi nào (nghĩa thời gian)?	Hai việc cùng thay đổi dần: As I get older, I get happier. (không dùng while)	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
@@ -86,7 +86,7 @@ unless = ?	if… not (trừ khi). Không thêm not: unless the pay is too low.	m
 in case khác if thế nào?	in case = phòng khi (làm trước); if = nếu (làm khi việc xảy ra).	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 Bỏ if bằng đảo ngữ: 3 dạng?	Should you need… · Were the child mine… · Had I not…	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 with / without / but for đi với gì?	Danh từ / đại từ: But for you, I'd have drowned.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
-as you know hay like you know?	As you know (điều đã biết → as). like chỉ được với *Like I said* (thân mật).	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
+as you know hay like you know?	As you know (điều đã biết/đã nói → as). Trong loại mệnh đề này like chỉ đi với say: *Like I said* (thân mật).	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 as if + điều không thật ở hiện tại?	Quá khứ đơn (were): He talks as if he knew everything.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 as if + điều không thật ở quá khứ?	Quá khứ hoàn thành: He looked as if he had worked very hard.	mlh-chuong-3-menh-de::03-menh-de-trang-ngu
 Ước điều trái với hiện tại: động từ sau wish chia thế nào?	Quá khứ đơn (V2): I wish I had a car.	mlh-chuong-3-menh-de::04-wish-if-only
