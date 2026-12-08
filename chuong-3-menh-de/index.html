@@ -624,7 +624,7 @@ em { font-style: italic; color: inherit; }
       ob.addEventListener('click', function () {
         if (answered || picked.length !== q.words.length) return;
         var built = picked.map(function (i) { return q.words[i]; }).join(' ');
-        var acc = (q.answer && q.answer.length ? q.answer : [q.words.join(' ')]);
+        var acc = [q.words.join(' ')].concat((q.answer || []).map(function (a) { return Array.isArray(a) ? a.join(' ') : a; }));
         var ok = acc.some(function (a) { return norm(a) === norm(built); });
         target.classList.add(ok ? 'correct' : 'wrong'); ob.disabled = true;
         finish(ok, acc[0]);
